@@ -1,0 +1,42 @@
+# SwiftPM & Xcode
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Built macOS bundles & distribution archives (use GitHub Releases instead of git tree)
+OmniScaleStudio.app/
+*.zip
+*.dmg
+*.pkg
+
+# macOS & Editor junk
+.DS_Store
+._*
+*.swp
+*.bak
+*.bak_*
+HANDOFF_GEMINI_NEON.md
+
+# Python caches & virtual environments (recreated via requirements-macos-py39.txt)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+Engines/surround_upmixer/.venv/
+Engines/surround_upmixer/temp/
+Engines/surround_upmixer/output/
+Engines/surround_upmixer/input/*
+!Engines/surround_upmixer/input/.gitkeep
+
+# Large AI model weight binaries (>50MB — exceeds GitHub 100MB single-file limit)
+# Downloaded via Scripts/download_surround_models.sh or in-app Engine Hub
+*.ckpt
+*.pth
+*.pt
+*.gguf
+*.onnx
+*.bin
+Engines/surround_upmixer/separator/models/*.safetensors
