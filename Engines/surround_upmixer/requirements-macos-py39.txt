@@ -1,0 +1,32 @@
+# macOS (Apple Silicon ARM64) + Python 3.9 运行时依赖
+# macOS (Apple Silicon ARM64) + Python 3.9 runtime dependencies
+
+# Web GUI 与音频输入输出 / Web GUI and audio I/O
+flask>=3.0,<3.2
+pydub>=0.25.1
+numpy>=1.26,<2.1
+scipy>=1.11,<1.14
+soundfile>=0.13.0
+
+# 深度学习框架 (支持 Apple Silicon MPS) / Deep-learning framework (MPS supported)
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+
+# 音频特征与重采样 / Audio features and resampling
+librosa==0.11.0
+soxr>=0.5.0
+matplotlib>=3.8,<3.10
+tqdm>=4.66
+
+# 模型架构与配置 / Model architectures and configs
+ml_collections
+loralib
+omegaconf>=2.3
+einops>=0.8
+beartype>=0.20
+rotary_embedding_torch>=0.9
+hyper-connections>=0.4
+packaging>=24
+PyYAML>=6
+safetensors>=0.4

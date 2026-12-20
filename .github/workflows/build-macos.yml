@@ -1,0 +1,35 @@
+name: Build & Test macOS ARM64
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-and-test:
+    runs-on: macos-14
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: brew install ffmpeg
+
+      - name: Check Python bridge scripts
+        run: python3 -m py_compile Scripts/*.py Engines/surround_upmixer/web_mixer.py
+
+      - name: Run Swift Unit Tests
+        run: swift test
+
+      - name: Build OmniScaleStudio.app (Lite CI Bundle)
+        run: |
+          chmod +x Scripts/build_app_bundle.sh Scripts/download_surround_models.sh
+          ./Scripts/build_app_bundle.sh --lite
+          codesign --verify --strict OmniScaleStudio.app
+
+      - name: Upload macOS ARM64 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OmniScaleStudio-macOS-ARM64-Lite
+          path: OmniScaleStudio-macOS-ARM64-Lite.zip

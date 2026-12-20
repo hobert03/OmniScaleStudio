@@ -1,0 +1,153 @@
+{
+  "slots": [
+    {
+      "id": 1,
+      "name": "配置 1",
+      "config": {
+        "center": {
+          "name": "中置 (C)",
+          "sources": [
+            {
+              "channel": "mono",
+              "source": "vocals",
+              "volume": 1
+            }
+          ]
+        },
+        "left_front": {
+          "name": "左前 (L)",
+          "sources": [
+            {
+              "channel": "left",
+              "source": "bass",
+              "volume": 1
+            },
+            {
+              "channel": "left",
+              "source": "drums",
+              "volume": 1
+            },
+            {
+              "channel": "left",
+              "source": "guitar",
+              "volume": 1
+            },
+            {
+              "channel": "left",
+              "source": "piano",
+              "volume": 1
+            },
+            {
+              "channel": "left",
+              "source": "other",
+              "volume": 1
+            },
+            {
+              "channel": "mono",
+              "decorrelate": 5501,
+              "source": "vocals",
+              "volume": 0.35
+            }
+          ]
+        },
+        "left_surround": {
+          "name": "左环绕 (LS)",
+          "sources": [
+            {
+              "channel": "left",
+              "source": "drums",
+              "volume": 0.25
+            },
+            {
+              "channel": "left",
+              "source": "guitar",
+              "volume": 0.35
+            },
+            {
+              "channel": "left",
+              "source": "piano",
+              "volume": 0.35
+            },
+            {
+              "channel": "left",
+              "source": "other",
+              "volume": 0.35
+            }
+          ]
+        },
+        "lfe": {
+          "name": "低音 (LFE)",
+          "sources": [
+            {
+              "channel": "mono",
+              "lowpass_hz": 120,
+              "source": "bass",
+              "volume": 0.32
+            }
+          ]
+        },
+        "right_front": {
+          "name": "右前 (R)",
+          "sources": [
+            {
+              "channel": "right",
+              "source": "bass",
+              "volume": 1
+            },
+            {
+              "channel": "right",
+              "source": "drums",
+              "volume": 1
+            },
+            {
+              "channel": "right",
+              "source": "guitar",
+              "volume": 1
+            },
+            {
+              "channel": "right",
+              "source": "piano",
+              "volume": 1
+            },
+            {
+              "channel": "right",
+              "source": "other",
+              "volume": 1
+            },
+            {
+              "channel": "mono",
+              "decorrelate": 6602,
+              "source": "vocals",
+              "volume": 0.35
+            }
+          ]
+        },
+        "right_surround": {
+          "name": "右环绕 (RS)",
+          "sources": [
+            {
+              "channel": "right",
+              "source": "drums",
+              "volume": 0.25
+            },
+            {
+              "channel": "right",
+              "source": "guitar",
+              "volume": 0.35
+            },
+            {
+              "channel": "right",
+              "source": "piano",
+              "volume": 0.35
+            },
+            {
+              "channel": "right",
+              "source": "other",
+              "volume": 0.35
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
